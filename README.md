@@ -11,7 +11,7 @@
 [![Firebase](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=black)](https://firebase.google.com/)
 [![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=flat-square&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
 
-[Live demo](https://shopease-993648425043.asia-southeast1.run.app/) · [Getting started](#-getting-started) · [Features](#-features) · [Deployment](#-deployment)
+[Live demo](https://shopease-993648425043.asia-southeast1.run.app) · [Getting started](#-getting-started) · [Features](#-features) · [Deployment](#-deployment)
 
 </div>
 
